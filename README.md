@@ -1,7 +1,6 @@
- 
 # Hi, I'm Saurav Kumar Singh 👋
 
-### AI Engineer | GenAI Developer | Java-Backend Developer
+### AI Engineer | GenAI Developer | Java Backend Developer
 
 🎓 **2026 Graduate | KIIT University | Computer Science & Engineering**
 
@@ -11,7 +10,18 @@ Building AI-powered applications, intelligent developer tools, and scalable back
 
 \<div align="center">
 
-\<a href="[https://github.com/Sauravv193](https://github.com/Sauravv193)">   \<img src="[https://img.shields.io/badge/GitHub-Sauravv193-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Sauravv193-181717?style=for-the-badge\&logo=github)" alt="GitHub"/> \</a> \<a href="[https://www.linkedin.com/in/saurav-kumar-singh-511024252](https://www.linkedin.com/in/saurav-kumar-singh-511024252)">   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/> \</a> \<a href="mailto\:sauravkumarsingh9991\@gmail.com">   \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/> \</a> \<a href="[https://leetcode.com/](https://leetcode.com/)">   \<img src="[https://img.shields.io/badge/LeetCode-180%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-180%2B%20Solved-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" alt="LeetCode"/> \</a>
+\<a href="[https://github.com/Sauravv193](https://github.com/Sauravv193)">
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-Sauravv193-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Sauravv193-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>
+\</a>
+\<a href="[https://www.linkedin.com/in/saurav-kumar-singh-511024252](https://www.linkedin.com/in/saurav-kumar-singh-511024252)">
+&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/>
+\</a>
+\<a href="mailto\:sauravkumarsingh9991\@gmail.com">
+&#x20; \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
+\</a>
+\<a href="[https://github.com/Sauravv193?tab=repositories](https://github.com/Sauravv193?tab=repositories)">
+&#x20; \<img src="[https://img.shields.io/badge/Repositories-Explore-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/Repositories-Explore-181717?style=for-the-badge\&logo=github)" alt="Repositories"/>
+\</a>
 
 \</div>
 
@@ -23,7 +33,7 @@ Building AI-powered applications, intelligent developer tools, and scalable back
 - 📊 Academic Performance: **8.29/10 CGPA**.
 - 🤖 Interested in Artificial Intelligence, Generative AI, and Backend Engineering.
 - 🧠 Building AI applications using LLMs, RAG, embeddings, and vector databases.
-- ⚙️ Developing backend applications and REST APIs using Python, FastAPI, Java, and Spring Boot.
+- ⚙️ Developing backend applications and REST APIs using Java, Spring Boot, Python, and FastAPI.
 - 🔍 Exploring AI-powered code intelligence, semantic search, and intelligent automation.
 - 💻 Solved **180+ problems on LeetCode**, strengthening Data Structures and Algorithms.
 - 🚀 Focused on building practical applications that solve real-world problems.
@@ -44,19 +54,48 @@ Building AI-powered applications, intelligent developer tools, and scalable back
 
 ### Backend Development
 
-\<p>   \<img src="[https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge\&logo=springboot\&logoColor=white)" alt="Spring Boot"/>   \<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" alt="FastAPI"/>   \<img src="[https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)" alt="Node.js"/>   \<img src="[https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express\&logoColor=white)" alt="Express.js"/>   \<img src="[https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge)" alt="REST APIs"/> \</p>
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge\&logo=springboot\&logoColor=white)" alt="Spring Boot"/>
+&#x20; \<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" alt="FastAPI"/>
+&#x20; \<img src="[https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)" alt="Node.js"/>
+&#x20; \<img src="[https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express\&logoColor=white)" alt="Express.js"/>
+&#x20; \<img src="[https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge)" alt="REST APIs"/>
+\</p>
 
 ### Frontend Development
 
-\<p>   \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" alt="React"/>   \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" alt="TypeScript"/>   \<img src="[https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)" alt="Tailwind CSS"/>   \<img src="[https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge\&logo=vite\&logoColor=white)" alt="Vite"/> \</p>
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" alt="React"/>
+&#x20; \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" alt="TypeScript"/>
+&#x20; \<img src="[https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)" alt="Tailwind CSS"/>
+&#x20; \<img src="[https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge\&logo=vite\&logoColor=white)" alt="Vite"/>
+&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" alt="HTML5"/>
+&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" alt="CSS3"/>
+\</p>
 
 ### AI / Generative AI / Machine Learning
 
-\<p>   \<img src="[https://img.shields.io/badge/Generative_AI-7B61FF?style=for-the-badge](https://img.shields.io/badge/Generative_AI-7B61FF?style=for-the-badge)" alt="Generative AI"/>   \<img src="[https://img.shields.io/badge/RAG-6C63FF?style=for-the-badge](https://img.shields.io/badge/RAG-6C63FF?style=for-the-badge)" alt="RAG"/>   \<img src="[https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)" alt="LangGraph"/>   \<img src="[https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge\&logo=googlegemini\&logoColor=white)" alt="Gemini API"/>   \<img src="[https://img.shields.io/badge/Embeddings-7952B3?style=for-the-badge](https://img.shields.io/badge/Embeddings-7952B3?style=for-the-badge)" alt="Embeddings"/>   \<img src="[https://img.shields.io/badge/Semantic_Search-00897B?style=for-the-badge](https://img.shields.io/badge/Semantic_Search-00897B?style=for-the-badge)" alt="Semantic Search"/>   \<img src="[https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge)" alt="Qdrant"/>   \<img src="[https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" alt="Scikit-learn"/>   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" alt="Pandas"/> \</p>
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Generative_AI-7B61FF?style=for-the-badge](https://img.shields.io/badge/Generative_AI-7B61FF?style=for-the-badge)" alt="Generative AI"/>
+&#x20; \<img src="[https://img.shields.io/badge/RAG-6C63FF?style=for-the-badge](https://img.shields.io/badge/RAG-6C63FF?style=for-the-badge)" alt="RAG"/>
+&#x20; \<img src="[https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)" alt="LangGraph"/>
+&#x20; \<img src="[https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge\&logo=googlegemini\&logoColor=white)" alt="Gemini API"/>
+&#x20; \<img src="[https://img.shields.io/badge/Embeddings-7952B3?style=for-the-badge](https://img.shields.io/badge/Embeddings-7952B3?style=for-the-badge)" alt="Embeddings"/>
+&#x20; \<img src="[https://img.shields.io/badge/Semantic_Search-00897B?style=for-the-badge](https://img.shields.io/badge/Semantic_Search-00897B?style=for-the-badge)" alt="Semantic Search"/>
+&#x20; \<img src="[https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge)" alt="Qdrant"/>
+&#x20; \<img src="[https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" alt="Scikit-learn"/>
+&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" alt="Pandas"/>
+\</p>
 
 ### Databases & Storage
 
-\<p>   \<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)" alt="PostgreSQL"/>   \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" alt="MySQL"/>   \<img src="[https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)" alt="MongoDB"/>   \<img src="[https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge\&logo=redis\&logoColor=white)" alt="Redis"/>   \<img src="[https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge)" alt="Qdrant"/> \</p>
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)" alt="PostgreSQL"/>
+&#x20; \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" alt="MySQL"/>
+&#x20; \<img src="[https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)" alt="MongoDB"/>
+&#x20; \<img src="[https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge\&logo=redis\&logoColor=white)" alt="Redis"/>
+&#x20; \<img src="[https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge)" alt="Qdrant"/>
+\</p>
 
 ### Tools & Platforms
 
@@ -66,6 +105,7 @@ Building AI-powered applications, intelligent developer tools, and scalable back
 &#x20; \<img src="[https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)" alt="Docker"/>
 &#x20; \<img src="[https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge\&logo=amazonaws\&logoColor=white)" alt="AWS"/>
 &#x20; \<img src="[https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)" alt="Postman"/>
+&#x20; \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" alt="VS Code"/>
 \</p>
 
 ---
@@ -108,7 +148,7 @@ An intelligent travel planning application that helps users generate personalize
 - User authentication with JWT and refresh tokens.
 - Google OAuth2 integration.
 - PostgreSQL-based persistent data storage.
-- Redis integration for caching and supporting application workflows.
+- Redis integration for caching and application workflows.
 - Responsive React-based frontend.
 
 **Tech Stack:** Java, Spring Boot, React, PostgreSQL, Redis, Gemini API, Spring Security, JWT.
@@ -157,9 +197,7 @@ A full-stack collaboration platform designed to help teams manage tasks, communi
 
 \<div align="center">
 
-\<a href="[https://leetcode.com/](https://leetcode.com/)">
-&#x20; \<img src="[https://img.shields.io/badge/LeetCode-180%2B%20Problems%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-180%2B%20Problems%20Solved-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" alt="LeetCode"/>
-\</a>
+\<a href="[https://leetcode.com/](https://leetcode.com/)">   \<img src="[https://img.shields.io/badge/LeetCode-180%2B%20Problems%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-180%2B%20Problems%20Solved-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" alt="LeetCode"/> \</a>
 
 **Practicing Data Structures & Algorithms and continuously improving problem-solving skills.**
 
@@ -182,6 +220,3 @@ I'm interested in connecting with developers, collaborating on interesting proje
 **Building | Learning | Innovating**
 
 \</div>
-
-
-</div>
